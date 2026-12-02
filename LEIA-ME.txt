@@ -1,0 +1,24 @@
+ALANA ANIJAR - ARQUIVOS DO SITE
+
+Este pacote contém a versão atualizada do site, com a abertura de 2,2 segundos,
+o crédito de Guilherme Lima e a barra de rolagem personalizada.
+
+ARQUIVOS
+- index.html: conteúdo e links.
+- styles.css: aparência, responsividade, animação e barra de rolagem.
+- app.js: apresentação e compartilhamento.
+- assets/: fotografias, capa do livro, logotipo, favicon, fontes e licenças.
+
+COMO USAR
+Extraia o ZIP mantendo a pasta assets junto dos outros arquivos.
+Abra index.html para visualizar ou publique todos os arquivos em uma hospedagem
+estática. Não é necessário instalar dependências nem executar uma compilação.
+O compartilhamento pela área de transferência funciona em HTTPS ou localhost.
+
+Se mudar o domínio, atualize os endereços absolutos em index.html:
+canonical, og:url, og:image e o valor inicial do campo share-url.
+
+PORTFÓLIO NO RODAPÉ
+https://portfolio-guilherme-lima.vercel.app/
+
+Fontes DM Sans e DM Serif Display: licenças OFL incluídas em assets.
